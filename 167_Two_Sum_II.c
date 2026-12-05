@@ -19,6 +19,7 @@ int *twoSum(int *numbers, int numbersSize, int target, int *returnSize) {
     } else {
 
       int *result = malloc(2 * sizeof(int));
+      // 加1是因為題目的index從1開始，所以要把array的索引都加1
       result[0] = left_index + 1;
       result[1] = right_index + 1;
 
